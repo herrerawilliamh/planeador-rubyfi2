@@ -149,6 +149,12 @@
         "nombre": "Acordaos",
         "frecuencia": "diaria",
         "notas": ""
+      },
+      {
+        "codigo": "S.Q.",
+        "nombre": "Quicumque",
+        "frecuencia": "diaria",
+        "notas": ""
       }
     ]
   }
