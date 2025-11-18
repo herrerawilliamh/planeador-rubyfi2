@@ -1,0 +1,145 @@
+{
+    "anio": 2026,
+    "tiempos_liturgicos_definicion": [
+      {
+        "codigo": "NAV",
+        "nombre": "Tiempo de Navidad",
+        "color_liturgico": "blanco o dorado",
+        "descripcion": "Celebra el misterio de la Encarnación y Nacimiento del Señor."
+      },
+      {
+        "codigo": "OT",
+        "nombre": "Tiempo Ordinario",
+        "color_liturgico": "verde",
+        "descripcion": "Tiempo de crecimiento y maduración de la vida cristiana."
+      },
+      {
+        "codigo": "CUA",
+        "nombre": "Cuaresma",
+        "color_liturgico": "morado",
+        "descripcion": "Tiempo de conversión, penitencia y preparación para la Pascua."
+      },
+      {
+        "codigo": "TRI",
+        "nombre": "Triduo Pascual",
+        "color_liturgico": "rojo y blanco",
+        "descripcion": "Desde la Misa vespertina del Jueves Santo hasta las segundas vísperas del Domingo de Pascua."
+      },
+      {
+        "codigo": "PAS",
+        "nombre": "Tiempo Pascual",
+        "color_liturgico": "blanco",
+        "descripcion": "Cincuenta días desde el Domingo de Pascua hasta Pentecostés."
+      },
+      {
+        "codigo": "ADV",
+        "nombre": "Adviento",
+        "color_liturgico": "morado (rosa en Gaudete)",
+        "descripcion": "Preparación para la Navidad y para la venida definitiva de Cristo."
+      }
+    ],
+  
+    "segmentos_tiempos_liturgicos_2026": [
+      {
+        "codigo_tiempo": "NAV",
+        "inicio": "2026-01-01",
+        "fin": "2026-01-11",
+        "nota": "Últimos días del Tiempo de Navidad que comenzó el 25-12-2025."
+      },
+      {
+        "codigo_tiempo": "OT",
+        "inicio": "2026-01-12",
+        "fin": "2026-02-17",
+        "nota": "Desde el lunes posterior al Bautismo del Señor hasta el día anterior al Miércoles de Ceniza."
+      },
+      {
+        "codigo_tiempo": "CUA",
+        "inicio": "2026-02-18",
+        "fin": "2026-04-01",
+        "nota": "Desde el Miércoles de Ceniza hasta antes de la Misa vespertina del Jueves Santo."
+      },
+      {
+        "codigo_tiempo": "TRI",
+        "inicio": "2026-04-02",
+        "fin": "2026-04-04",
+        "nota": "Jueves Santo, Viernes Santo y Sábado Santo."
+      },
+      {
+        "codigo_tiempo": "PAS",
+        "inicio": "2026-04-05",
+        "fin": "2026-05-24",
+        "nota": "Desde el Domingo de Pascua de la Resurrección hasta el Domingo de Pentecostés inclusive."
+      },
+      {
+        "codigo_tiempo": "OT",
+        "inicio": "2026-05-25",
+        "fin": "2026-11-28",
+        "nota": "Reanudación del Tiempo Ordinario después de Pentecostés hasta la víspera del I Domingo de Adviento."
+      },
+      {
+        "codigo_tiempo": "ADV",
+        "inicio": "2026-11-29",
+        "fin": "2026-12-24",
+        "nota": "Desde el I Domingo de Adviento hasta la tarde del 24 de diciembre."
+      },
+      {
+        "codigo_tiempo": "NAV",
+        "inicio": "2026-12-25",
+        "fin": "2026-12-31",
+        "nota": "Inicio del nuevo ciclo de Navidad, que continúa en 2027."
+      }
+    ],
+  
+    "rangos_celebracion": [
+      {
+        "codigo": "S",
+        "nombre": "Solemnidad",
+        "descripcion": "Celebración principal; generalmente con vísperas propias y Gloria y Credo en la Misa."
+      },
+      {
+        "codigo": "F",
+        "nombre": "Fiesta",
+        "descripcion": "Celebración importante; normalmente con Gloria en la Misa."
+      },
+      {
+        "codigo": "M",
+        "nombre": "Memoria obligatoria",
+        "descripcion": "Se debe celebrar, salvo que sea impedida por una fiesta o solemnidad superior."
+      },
+      {
+        "codigo": "m",
+        "nombre": "Memoria facultativa",
+        "descripcion": "Se puede celebrar o sustituir por la feria del día."
+      },
+      {
+        "codigo": "m*",
+        "nombre": "Conmemoración facultativa",
+        "descripcion": "Conmemoración muy simple; en muchos calendarios se reduce a una mención opcional."
+      }
+    ],
+  
+    "ejemplo_estructura_por_dia": [
+      {
+        "fecha": "2026-01-01",
+        "tiempo_liturgico": "NAV",
+        "rango": "S",
+        "titulo": "Santa María, Madre de Dios",
+        "pais": "Colombia"
+      },
+      {
+        "fecha": "2026-01-04",
+        "tiempo_liturgico": "NAV",
+        "rango": "S",
+        "titulo": "La Epifanía del Señor",
+        "pais": "Colombia"
+      },
+      {
+        "fecha": "2026-01-11",
+        "tiempo_liturgico": "NAV",
+        "rango": "F",
+        "titulo": "El Bautismo del Señor",
+        "pais": "Colombia"
+      }
+    ]
+  }
+  

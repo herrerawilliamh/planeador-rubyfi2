@@ -1,0 +1,2248 @@
+{
+    "enero": [
+      {
+        "fecha": "2026-01-01",
+        "rango": "S",
+        "celebracion": "Santa María, Madre de Dios",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-02",
+        "rango": "M",
+        "celebracion": "Santos Basilio Magno y Gregorio de Nacianzo, obispos y doctores de la Iglesia",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-03",
+        "rango": "m",
+        "celebracion": "El Santísimo Nombre de Jesús (sábado de la II Semana de Navidad)",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-04",
+        "rango": "S",
+        "celebracion": "La Epifanía del Señor",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-05",
+        "rango": "",
+        "celebracion": "Lunes después de la Epifanía",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-06",
+        "rango": "",
+        "celebracion": "Martes después de la Epifanía",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-07",
+        "rango": "m",
+        "celebracion": "San Raimundo de Peñafort, presbítero (Miércoles después de la Epifanía)",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-08",
+        "rango": "",
+        "celebracion": "Jueves después de la Epifanía",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-09",
+        "rango": "",
+        "celebracion": "Viernes después de la Epifanía",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-10",
+        "rango": "",
+        "celebracion": "Sábado después de la Epifanía",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-11",
+        "rango": "F",
+        "celebracion": "El Bautismo del Señor",
+        "tiempo": "NAV"
+      },
+      {
+        "fecha": "2026-01-12",
+        "rango": "",
+        "celebracion": "Lunes de la I Semana del Tiempo Ordinario",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-13",
+        "rango": "m",
+        "celebracion": "San Hilario, obispo y doctor de la Iglesia",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-14",
+        "rango": "",
+        "celebracion": "Miércoles de la I Semana del Tiempo Ordinario",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-15",
+        "rango": "",
+        "celebracion": "Jueves de la I Semana del Tiempo Ordinario",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-16",
+        "rango": "",
+        "celebracion": "Viernes de la I Semana del Tiempo Ordinario",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-17",
+        "rango": "M",
+        "celebracion": "San Antonio, abad",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-18",
+        "rango": "",
+        "celebracion": "II Domingo del Tiempo Ordinario",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-19",
+        "rango": "",
+        "celebracion": "Lunes de la II Semana del Tiempo Ordinario",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-20",
+        "rango": "m",
+        "celebracion": "San Fabián, papa y mártir; San Sebastián, mártir",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-21",
+        "rango": "M",
+        "celebracion": "Santa Inés, virgen y mártir",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-22",
+        "rango": "m",
+        "celebracion": "San Vicente, diácono y mártir",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-23",
+        "rango": "",
+        "celebracion": "Viernes de la II Semana del Tiempo Ordinario",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-24",
+        "rango": "M",
+        "celebracion": "San Francisco de Sales, obispo y doctor de la Iglesia",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-25",
+        "rango": "",
+        "celebracion": "III Domingo del Tiempo Ordinario",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-26",
+        "rango": "M",
+        "celebracion": "Santos Timoteo y Tito, obispos",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-27",
+        "rango": "m",
+        "celebracion": "Santa Ángela Merici, virgen",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-28",
+        "rango": "M",
+        "celebracion": "Santo Tomás de Aquino, presbítero y doctor de la Iglesia",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-29",
+        "rango": "",
+        "celebracion": "Jueves de la III Semana del Tiempo Ordinario",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-30",
+        "rango": "",
+        "celebracion": "Viernes de la III Semana del Tiempo Ordinario",
+        "tiempo": "OT"
+      },
+      {
+        "fecha": "2026-01-31",
+        "rango": "M",
+        "celebracion": "San Juan Bosco, presbítero",
+        "tiempo": "OT"
+      }
+    ],
+    "febrero": [
+        {
+          "fecha": "2026-02-01",
+          "rango": "",
+          "celebracion": "IV Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-02",
+          "rango": "F",
+          "celebracion": "La Presentación del Señor",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-03",
+          "rango": "m",
+          "celebracion": "San Blas, obispo y mártir; San Óscar, obispo (Martes de la IV Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-04",
+          "rango": "",
+          "celebracion": "Miércoles de la IV Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-05",
+          "rango": "M",
+          "celebracion": "Santa Águeda, virgen y mártir",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-06",
+          "rango": "M",
+          "celebracion": "Santos Pablo Miki y compañeros, mártires",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-07",
+          "rango": "m",
+          "celebracion": "Santa María en sábado (Sábado de la IV Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-08",
+          "rango": "",
+          "celebracion": "V Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-09",
+          "rango": "",
+          "celebracion": "Lunes de la V Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-10",
+          "rango": "M",
+          "celebracion": "Santa Escolástica, virgen",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-11",
+          "rango": "m",
+          "celebracion": "Nuestra Señora de Lourdes (Miércoles de la V Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-12",
+          "rango": "",
+          "celebracion": "Jueves de la V Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-13",
+          "rango": "",
+          "celebracion": "Viernes de la V Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-14",
+          "rango": "M",
+          "celebracion": "Santos Cirilo, monje, y Metodio, obispo",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-15",
+          "rango": "",
+          "celebracion": "VI Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-16",
+          "rango": "",
+          "celebracion": "Lunes de la VI Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-17",
+          "rango": "m",
+          "celebracion": "Los Santos Siete Fundadores de la Orden de los Servitas (Martes de la VI Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-02-18",
+          "rango": "",
+          "celebracion": "Miércoles de Ceniza",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-02-19",
+          "rango": "",
+          "celebracion": "Jueves después de Ceniza",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-02-20",
+          "rango": "",
+          "celebracion": "Viernes después de Ceniza",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-02-21",
+          "rango": "m*",
+          "celebracion": "San Pedro Damián, obispo y doctor de la Iglesia (Sábado después de Ceniza)",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-02-22",
+          "rango": "",
+          "celebracion": "I Domingo de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-02-23",
+          "rango": "m*",
+          "celebracion": "San Policarpo, obispo y mártir (Lunes de la I Semana de Cuaresma)",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-02-24",
+          "rango": "",
+          "celebracion": "Martes de la I Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-02-25",
+          "rango": "",
+          "celebracion": "Miércoles de la I Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-02-26",
+          "rango": "",
+          "celebracion": "Jueves de la I Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-02-27",
+          "rango": "m*",
+          "celebracion": "San Gregorio de Narek, abad y doctor de la Iglesia (Viernes de la I Semana de Cuaresma)",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-02-28",
+          "rango": "",
+          "celebracion": "Sábado de la I Semana de Cuaresma",
+          "tiempo": "CUA"
+        }
+      ],
+      "marzo": [
+        {
+          "fecha": "2026-03-01",
+          "rango": "",
+          "celebracion": "II Domingo de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-02",
+          "rango": "",
+          "celebracion": "Lunes de la II Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-03",
+          "rango": "",
+          "celebracion": "Martes de la II Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-04",
+          "rango": "m*",
+          "celebracion": "San Casimiro (Miércoles de la II Semana de Cuaresma)",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-05",
+          "rango": "",
+          "celebracion": "Jueves de la II Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-06",
+          "rango": "",
+          "celebracion": "Viernes de la II Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-07",
+          "rango": "m*",
+          "celebracion": "Santas Perpetua y Felicidad, mártires (Sábado de la II Semana de Cuaresma)",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-08",
+          "rango": "",
+          "celebracion": "III Domingo de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-09",
+          "rango": "m*",
+          "celebracion": "Santa Francisca Romana, religiosa (Lunes de la III Semana de Cuaresma)",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-10",
+          "rango": "",
+          "celebracion": "Martes de la III Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-11",
+          "rango": "",
+          "celebracion": "Miércoles de la III Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-12",
+          "rango": "",
+          "celebracion": "Jueves de la III Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-13",
+          "rango": "",
+          "celebracion": "Viernes de la III Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-14",
+          "rango": "",
+          "celebracion": "Sábado de la III Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-15",
+          "rango": "",
+          "celebracion": "IV Domingo de Cuaresma «Laetare»",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-16",
+          "rango": "",
+          "celebracion": "Lunes de la IV Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-17",
+          "rango": "m*",
+          "celebracion": "San Patricio, obispo (Martes de la IV Semana de Cuaresma)",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-18",
+          "rango": "m*",
+          "celebracion": "San Cirilo de Jerusalén, obispo y doctor de la Iglesia (Miércoles de la IV Semana de Cuaresma)",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-19",
+          "rango": "S",
+          "celebracion": "San José, esposo de la Bienaventurada Virgen María",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-20",
+          "rango": "",
+          "celebracion": "Viernes de la IV Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-21",
+          "rango": "",
+          "celebracion": "Sábado de la IV Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-22",
+          "rango": "",
+          "celebracion": "V Domingo de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-23",
+          "rango": "m*",
+          "celebracion": "Santo Toribio de Mogrovejo, obispo (Lunes de la V Semana de Cuaresma)",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-24",
+          "rango": "",
+          "celebracion": "Martes de la V Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-25",
+          "rango": "S",
+          "celebracion": "La Anunciación del Señor",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-26",
+          "rango": "",
+          "celebracion": "Jueves de la V Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-27",
+          "rango": "",
+          "celebracion": "Viernes de la V Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-28",
+          "rango": "",
+          "celebracion": "Sábado de la V Semana de Cuaresma",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-29",
+          "rango": "",
+          "celebracion": "Domingo de Ramos en la Pasión del Señor",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-30",
+          "rango": "",
+          "celebracion": "Lunes Santo",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-03-31",
+          "rango": "",
+          "celebracion": "Martes Santo",
+          "tiempo": "CUA"
+        }
+      ],
+      "abril": [
+        {
+          "fecha": "2026-04-01",
+          "rango": "",
+          "celebracion": "Miércoles Santo",
+          "tiempo": "CUA"
+        },
+        {
+          "fecha": "2026-04-02",
+          "rango": "",
+          "celebracion": "Jueves Santo en la Cena del Señor",
+          "tiempo": "TRI"
+        },
+        {
+          "fecha": "2026-04-03",
+          "rango": "",
+          "celebracion": "Viernes Santo en la Pasión del Señor",
+          "tiempo": "TRI"
+        },
+        {
+          "fecha": "2026-04-04",
+          "rango": "",
+          "celebracion": "Sábado Santo de la Sepultura del Señor",
+          "tiempo": "TRI"
+        },
+        {
+          "fecha": "2026-04-05",
+          "rango": "S",
+          "celebracion": "Domingo de Pascua de la Resurrección del Señor",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-06",
+          "rango": "S",
+          "celebracion": "Lunes de la Octava de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-07",
+          "rango": "S",
+          "celebracion": "Martes de la Octava de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-08",
+          "rango": "S",
+          "celebracion": "Miércoles de la Octava de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-09",
+          "rango": "S",
+          "celebracion": "Jueves de la Octava de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-10",
+          "rango": "S",
+          "celebracion": "Viernes de la Octava de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-11",
+          "rango": "S",
+          "celebracion": "Sábado de la Octava de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-12",
+          "rango": "",
+          "celebracion": "II Domingo de Pascua o de la Divina Misericordia",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-13",
+          "rango": "m",
+          "celebracion": "San Martín I, papa y mártir (Lunes de la II Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-14",
+          "rango": "",
+          "celebracion": "Martes de la II Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-15",
+          "rango": "",
+          "celebracion": "Miércoles de la II Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-16",
+          "rango": "",
+          "celebracion": "Jueves de la II Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-17",
+          "rango": "",
+          "celebracion": "Viernes de la II Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-18",
+          "rango": "",
+          "celebracion": "Sábado de la II Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-19",
+          "rango": "",
+          "celebracion": "III Domingo de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-20",
+          "rango": "",
+          "celebracion": "Lunes de la III Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-21",
+          "rango": "m",
+          "celebracion": "San Anselmo, obispo y doctor de la Iglesia (Martes de la III Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-22",
+          "rango": "",
+          "celebracion": "Miércoles de la III Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-23",
+          "rango": "m",
+          "celebracion": "San Adalberto, obispo y mártir; San Jorge, mártir (Jueves de la III Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-24",
+          "rango": "m",
+          "celebracion": "San Fidel de Sigmaringa, presbítero y mártir (Viernes de la III Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-25",
+          "rango": "F",
+          "celebracion": "San Marcos, evangelista",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-26",
+          "rango": "",
+          "celebracion": "IV Domingo de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-27",
+          "rango": "",
+          "celebracion": "Lunes de la IV Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-28",
+          "rango": "m",
+          "celebracion": "San Luis María Grignion de Montfort, presbítero; San Pedro Chanel, presbítero y mártir (Martes de la IV Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-29",
+          "rango": "M",
+          "celebracion": "Santa Catalina de Siena, virgen y doctora de la Iglesia",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-04-30",
+          "rango": "m",
+          "celebracion": "San Pío V, papa (Jueves de la IV Semana de Pascua)",
+          "tiempo": "PAS"
+        }
+      ],
+      "mayo": [
+        {
+          "fecha": "2026-05-01",
+          "rango": "m",
+          "celebracion": "San José Obrero (Viernes de la IV Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-02",
+          "rango": "M",
+          "celebracion": "San Atanasio, obispo y doctor de la Iglesia",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-03",
+          "rango": "",
+          "celebracion": "V Domingo de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-04",
+          "rango": "F",
+          "celebracion": "Santos Felipe y Santiago, apóstoles",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-05",
+          "rango": "",
+          "celebracion": "Martes de la V Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-06",
+          "rango": "",
+          "celebracion": "Miércoles de la V Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-07",
+          "rango": "",
+          "celebracion": "Jueves de la V Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-08",
+          "rango": "",
+          "celebracion": "Viernes de la V Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-09",
+          "rango": "",
+          "celebracion": "Sábado de la V Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-10",
+          "rango": "",
+          "celebracion": "VI Domingo de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-11",
+          "rango": "",
+          "celebracion": "Lunes de la VI Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-12",
+          "rango": "m",
+          "celebracion": "San Pancracio, mártir; Santos Nereo y Aquileo, mártires (Martes de la VI Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-13",
+          "rango": "m",
+          "celebracion": "Nuestra Señora de Fátima (Miércoles de la VI Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-14",
+          "rango": "F",
+          "celebracion": "San Matías, apóstol",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-15",
+          "rango": "",
+          "celebracion": "Viernes de la VI Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-16",
+          "rango": "",
+          "celebracion": "Sábado de la VI Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-17",
+          "rango": "S",
+          "celebracion": "La Ascensión del Señor",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-18",
+          "rango": "m",
+          "celebracion": "San Juan I, papa y mártir (Lunes de la VII Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-19",
+          "rango": "m",
+          "celebracion": "Santa María Bernarda Bütler, virgen (Martes de la VII Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-20",
+          "rango": "m",
+          "celebracion": "San Bernardino de Siena, presbítero (Miércoles de la VII Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-21",
+          "rango": "m",
+          "celebracion": "Santos Cristóbal Magallanes, presbítero, y compañeros, mártires (Jueves de la VII Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-22",
+          "rango": "m",
+          "celebracion": "Santa Rita de Casia, religiosa (Viernes de la VII Semana de Pascua)",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-23",
+          "rango": "",
+          "celebracion": "Sábado de la VII Semana de Pascua",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-24",
+          "rango": "S",
+          "celebracion": "Domingo de Pentecostés",
+          "tiempo": "PAS"
+        },
+        {
+          "fecha": "2026-05-25",
+          "rango": "M",
+          "celebracion": "Bienaventurada Virgen María, Madre de la Iglesia",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-05-26",
+          "rango": "M",
+          "celebracion": "Santa Mariana de Jesús Paredes y Flórez, virgen",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-05-27",
+          "rango": "m",
+          "celebracion": "San Agustín de Canterbury, obispo (Miércoles de la VIII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-05-28",
+          "rango": "F",
+          "celebracion": "Nuestro Señor Jesucristo, Sumo y Eterno Sacerdote",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-05-29",
+          "rango": "m",
+          "celebracion": "San Paolo VI, papa (Viernes de la VIII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-05-30",
+          "rango": "m",
+          "celebracion": "Santa María en sábado (Sábado de la VIII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-05-31",
+          "rango": "S",
+          "celebracion": "La Santísima Trinidad",
+          "tiempo": "OT"
+        }
+      ],
+      "junio": [
+        {
+          "fecha": "2026-06-01",
+          "rango": "M",
+          "celebracion": "San Justino, mártir",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-02",
+          "rango": "m",
+          "celebracion": "Santos Marcelino y Pedro, mártires (Martes de la IX Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-03",
+          "rango": "M",
+          "celebracion": "Santos Carlos Luanga y compañeros, mártires",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-04",
+          "rango": "",
+          "celebracion": "Jueves de la IX Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-05",
+          "rango": "M",
+          "celebracion": "San Bonifacio, obispo y mártir",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-06",
+          "rango": "m",
+          "celebracion": "San Norberto, obispo; Santa María en sábado (Sábado de la IX Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-07",
+          "rango": "S",
+          "celebracion": "El Cuerpo y la Sangre Santísimos de Cristo",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-08",
+          "rango": "",
+          "celebracion": "Lunes de la X Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-09",
+          "rango": "m",
+          "celebracion": "San Efrén, diácono y doctor de la Iglesia (Martes de la X Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-10",
+          "rango": "",
+          "celebracion": "Miércoles de la X Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-11",
+          "rango": "M",
+          "celebracion": "San Bernabé, apóstol",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-12",
+          "rango": "S",
+          "celebracion": "El Sagrado Corazón de Jesús",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-13",
+          "rango": "m",
+          "celebracion": "El Inmaculado Corazón de María; San Antonio de Padua, presbítero y doctor de la Iglesia",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-14",
+          "rango": "",
+          "celebracion": "XI Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-15",
+          "rango": "",
+          "celebracion": "Lunes de la XI Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-16",
+          "rango": "",
+          "celebracion": "Martes de la XI Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-17",
+          "rango": "",
+          "celebracion": "Miércoles de la XI Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-18",
+          "rango": "",
+          "celebracion": "Jueves de la XI Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-19",
+          "rango": "m",
+          "celebracion": "San Romualdo, abad (Viernes de la XI Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-20",
+          "rango": "m",
+          "celebracion": "Santa María en sábado (Sábado de la XI Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-21",
+          "rango": "",
+          "celebracion": "XII Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-22",
+          "rango": "m",
+          "celebracion": "San Paulino de Nola, obispo; Santos Juan Fisher, obispo, y Tomás Moro, mártires (Lunes de la XII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-23",
+          "rango": "",
+          "celebracion": "Martes de la XII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-24",
+          "rango": "S",
+          "celebracion": "El Nacimiento de San Juan Bautista",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-25",
+          "rango": "",
+          "celebracion": "Jueves de la XII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-26",
+          "rango": "m",
+          "celebracion": "San Josemaría Escrivá de Balaguer, presbítero (Viernes de la XII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-27",
+          "rango": "m",
+          "celebracion": "San Cirilo de Alejandría, obispo y doctor de la Iglesia; Santa María en sábado (Sábado de la XII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-28",
+          "rango": "",
+          "celebracion": "XIII Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-29",
+          "rango": "S",
+          "celebracion": "Santos Pedro y Pablo, apóstoles",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-06-30",
+          "rango": "m",
+          "celebracion": "Los Santos Primeros mártires de la Iglesia de Roma (Martes de la XIII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        }
+      ],
+      "julio": [
+        {
+          "fecha": "2026-07-01",
+          "rango": "",
+          "celebracion": "Miércoles de la XIII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-02",
+          "rango": "",
+          "celebracion": "Jueves de la XIII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-03",
+          "rango": "F",
+          "celebracion": "Santo Tomás, apóstol",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-04",
+          "rango": "m",
+          "celebracion": "Santa Isabel de Portugal; Santa María en sábado (Sábado de la XIII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-05",
+          "rango": "",
+          "celebracion": "XIV Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-06",
+          "rango": "m",
+          "celebracion": "Santa María Goretti, virgen y mártir (Lunes de la XIV Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-07",
+          "rango": "",
+          "celebracion": "Martes de la XIV Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-08",
+          "rango": "",
+          "celebracion": "Miércoles de la XIV Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-09",
+          "rango": "F",
+          "celebracion": "Nuestra Señora del Rosario de Chiquinquirá",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-10",
+          "rango": "m",
+          "celebracion": "Santos Agustín Zhao Rong, presbítero, y compañeros, mártires (Viernes de la XIV Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-11",
+          "rango": "M",
+          "celebracion": "San Benito, abad",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-12",
+          "rango": "",
+          "celebracion": "XV Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-13",
+          "rango": "m",
+          "celebracion": "San Enrique (Lunes de la XV Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-14",
+          "rango": "m",
+          "celebracion": "San Camilo de Lellis, presbítero (Martes de la XV Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-15",
+          "rango": "M",
+          "celebracion": "San Buenaventura, obispo y doctor de la Iglesia",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-16",
+          "rango": "M",
+          "celebracion": "Nuestra Señora del Carmen",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-17",
+          "rango": "",
+          "celebracion": "Viernes de la XV Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-18",
+          "rango": "m",
+          "celebracion": "Santa María en sábado (Sábado de la XV Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-19",
+          "rango": "",
+          "celebracion": "XVI Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-20",
+          "rango": "m",
+          "celebracion": "San Apolinar, obispo y mártir (Lunes de la XVI Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-21",
+          "rango": "m",
+          "celebracion": "San Lorenzo de Brindis, presbítero y doctor de la Iglesia (Martes de la XVI Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-22",
+          "rango": "F",
+          "celebracion": "Santa María Magdalena",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-23",
+          "rango": "m",
+          "celebracion": "Santa Brígida de Suecia, religiosa (Jueves de la XVI Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-24",
+          "rango": "m",
+          "celebracion": "San Sarbelio Makhluf, presbítero (Viernes de la XVI Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-25",
+          "rango": "F",
+          "celebracion": "Santiago, apóstol",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-26",
+          "rango": "",
+          "celebracion": "XVII Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-27",
+          "rango": "",
+          "celebracion": "Lunes de la XVII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-28",
+          "rango": "",
+          "celebracion": "Martes de la XVII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-29",
+          "rango": "M",
+          "celebracion": "Santos Marta, María y Lázaro",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-30",
+          "rango": "m",
+          "celebracion": "San Pedro Crisólogo, obispo y doctor de la Iglesia (Jueves de la XVII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-07-31",
+          "rango": "M",
+          "celebracion": "San Ignacio de Loyola, presbítero",
+          "tiempo": "OT"
+        }
+      ],
+      "agosto": [
+        {
+          "fecha": "2026-08-01",
+          "rango": "M",
+          "celebracion": "San Alfonso María de Ligorio, obispo y doctor de la Iglesia",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-02",
+          "rango": "",
+          "celebracion": "XVIII Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-03",
+          "rango": "",
+          "celebracion": "Lunes de la XVIII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-04",
+          "rango": "M",
+          "celebracion": "San Juan María Vianney, presbítero",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-05",
+          "rango": "m",
+          "celebracion": "La Dedicación de la Basílica de Santa María (Miércoles de la XVIII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-06",
+          "rango": "F",
+          "celebracion": "La Transfiguración del Señor",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-07",
+          "rango": "m",
+          "celebracion": "San Cayetano, presbítero; Santos Sixto II, papa, y compañeros, mártires (Viernes de la XVIII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-08",
+          "rango": "M",
+          "celebracion": "Santo Domingo, presbítero",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-09",
+          "rango": "",
+          "celebracion": "XIX Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-10",
+          "rango": "F",
+          "celebracion": "San Lorenzo, diácono y mártir",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-11",
+          "rango": "M",
+          "celebracion": "Santa Clara, virgen",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-12",
+          "rango": "m",
+          "celebracion": "Santa Juana Francisca de Chantal, religiosa (Miércoles de la XIX Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-13",
+          "rango": "m",
+          "celebracion": "Santos Ponciano, papa, e Hipólito, presbítero, mártires (Jueves de la XIX Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-14",
+          "rango": "M",
+          "celebracion": "San Maximiliano María Kolbe, presbítero y mártir",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-15",
+          "rango": "S",
+          "celebracion": "La Asunción de la Santísima Virgen María",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-16",
+          "rango": "",
+          "celebracion": "XX Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-17",
+          "rango": "M",
+          "celebracion": "Santa Beatriz da Silva, virgen",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-18",
+          "rango": "",
+          "celebracion": "Martes de la XX Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-19",
+          "rango": "m",
+          "celebracion": "San Ezequiel Moreno Díaz, obispo; San Juan Eudes, presbítero (Miércoles de la XX Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-20",
+          "rango": "M",
+          "celebracion": "San Bernardo, abad y doctor de la Iglesia",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-21",
+          "rango": "M",
+          "celebracion": "San Pío X, papa",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-22",
+          "rango": "M",
+          "celebracion": "La Santísima Virgen María, Reina",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-23",
+          "rango": "",
+          "celebracion": "XXI Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-24",
+          "rango": "F",
+          "celebracion": "San Bartolomé, apóstol",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-25",
+          "rango": "m",
+          "celebracion": "San José de Calasanz, presbítero; San Luis de Francia (Martes de la XXI Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-26",
+          "rango": "m",
+          "celebracion": "Santa Teresa de Jesús Jornet e Ibars, virgen (Miércoles de la XXI Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-27",
+          "rango": "M",
+          "celebracion": "Santa Mónica",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-28",
+          "rango": "M",
+          "celebracion": "San Agustín, obispo y doctor de la Iglesia",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-29",
+          "rango": "M",
+          "celebracion": "El Martirio de San Juan Bautista",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-30",
+          "rango": "",
+          "celebracion": "XXII Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-08-31",
+          "rango": "",
+          "celebracion": "Lunes de la XXII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        }
+      ],
+      "septiembre": [
+        {
+          "fecha": "2026-09-01",
+          "rango": "",
+          "celebracion": "Martes de la XXII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-02",
+          "rango": "",
+          "celebracion": "Miércoles de la XXII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-03",
+          "rango": "M",
+          "celebracion": "San Gregorio Magno, papa y doctor de la Iglesia",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-04",
+          "rango": "",
+          "celebracion": "Viernes de la XXII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-05",
+          "rango": "m",
+          "celebracion": "Santa Teresa de Calcuta, virgen; Santa María en sábado",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-06",
+          "rango": "",
+          "celebracion": "XXIII Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-07",
+          "rango": "",
+          "celebracion": "Lunes de la XXIII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-08",
+          "rango": "F",
+          "celebracion": "La Natividad de la Bienaventurada Virgen María",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-09",
+          "rango": "M",
+          "celebracion": "San Pedro Claver, presbítero",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-10",
+          "rango": "",
+          "celebracion": "Jueves de la XXIII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-11",
+          "rango": "",
+          "celebracion": "Viernes de la XXIII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-12",
+          "rango": "m",
+          "celebracion": "El Santísimo Nombre de María",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-13",
+          "rango": "",
+          "celebracion": "XXIV Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-14",
+          "rango": "",
+          "celebracion": "Lunes de la XXIV Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-15",
+          "rango": "M",
+          "celebracion": "Nuestra Señora de los Dolores",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-16",
+          "rango": "M",
+          "celebracion": "Santos Cornelio, papa, y Cipriano, obispo, mártires",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-17",
+          "rango": "m",
+          "celebracion": "San Roberto Belarmino, obispo y doctor de la Iglesia; Santa Hildegarda de Bingen, virgen y doctora de la Iglesia",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-18",
+          "rango": "",
+          "celebracion": "Viernes de la XXIV Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-19",
+          "rango": "m",
+          "celebracion": "San Jenaro, obispo y mártir; Santa María en sábado",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-20",
+          "rango": "",
+          "celebracion": "XXV Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-21",
+          "rango": "F",
+          "celebracion": "San Mateo, apóstol y evangelista",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-22",
+          "rango": "",
+          "celebracion": "Martes de la XXV Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-23",
+          "rango": "M",
+          "celebracion": "San Pío de Pietrelcina, presbítero",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-24",
+          "rango": "",
+          "celebracion": "Jueves de la XXV Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-25",
+          "rango": "",
+          "celebracion": "Viernes de la XXV Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-26",
+          "rango": "m",
+          "celebracion": "Santos Cosme y Damián, mártires; Santa María en sábado",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-27",
+          "rango": "",
+          "celebracion": "XXVI Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-28",
+          "rango": "m",
+          "celebracion": "San Wenceslao, mártir; Santos Lorenzo Ruiz y compañeros, mártires",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-29",
+          "rango": "F",
+          "celebracion": "Santos Miguel, Gabriel y Rafael, arcángeles",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-09-30",
+          "rango": "M",
+          "celebracion": "San Jerónimo, presbítero y doctor de la Iglesia",
+          "tiempo": "OT"
+        }
+      ],
+      "octubre": [
+        {
+          "fecha": "2026-10-01",
+          "rango": "M",
+          "celebracion": "Santa Teresa del Niño Jesús, virgen y doctora de la Iglesia",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-02",
+          "rango": "M",
+          "celebracion": "Los Santos Ángeles Custodios",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-03",
+          "rango": "m",
+          "celebracion": "Sábado de la XXVI Semana del Tiempo Ordinario; Santa María en sábado",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-04",
+          "rango": "",
+          "celebracion": "XXVII Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-05",
+          "rango": "m",
+          "celebracion": "Santa Faustina Kowalska, virgen (Lunes de la XXVII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-06",
+          "rango": "m",
+          "celebracion": "San Bruno, presbítero (Martes de la XXVII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-07",
+          "rango": "M",
+          "celebracion": "Nuestra Señora del Rosario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-08",
+          "rango": "",
+          "celebracion": "Jueves de la XXVII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-09",
+          "rango": "M",
+          "celebracion": "San Luis Bertrán, presbítero",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-10",
+          "rango": "m",
+          "celebracion": "Sábado de la XXVII Semana del Tiempo Ordinario; Santa María en sábado",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-11",
+          "rango": "",
+          "celebracion": "XXVIII Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-12",
+          "rango": "",
+          "celebracion": "Lunes de la XXVIII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-13",
+          "rango": "",
+          "celebracion": "Martes de la XXVIII Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-14",
+          "rango": "m",
+          "celebracion": "San Calixto I, papa y mártir (Miércoles de la XXVIII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-15",
+          "rango": "M",
+          "celebracion": "Santa Teresa de Jesús, virgen y doctora de la Iglesia",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-16",
+          "rango": "m",
+          "celebracion": "Santa Eduviges, religiosa; Santa Margarita María de Alacoque, virgen (Viernes de la XXVIII Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-17",
+          "rango": "M",
+          "celebracion": "San Ignacio de Antioquía, obispo y mártir",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-18",
+          "rango": "",
+          "celebracion": "XXIX Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-19",
+          "rango": "m",
+          "celebracion": "San Pablo de la Cruz, presbítero; Santos Juan de Brébeuf e Isaac Jogues, presbíteros, y compañeros, mártires (Lunes de la XXIX Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-20",
+          "rango": "",
+          "celebracion": "Martes de la XXIX Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-21",
+          "rango": "m",
+          "celebracion": "Santa Laura Montoya, virgen (Miércoles de la XXIX Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-22",
+          "rango": "m",
+          "celebracion": "San Juan Pablo II, papa (Jueves de la XXIX Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-23",
+          "rango": "m",
+          "celebracion": "San Juan de Capistrano, presbítero (Viernes de la XXIX Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-24",
+          "rango": "m",
+          "celebracion": "San Antonio María Claret, obispo; Santa María en sábado (Sábado de la XXIX Semana del Tiempo Ordinario)",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-25",
+          "rango": "",
+          "celebracion": "XXX Domingo del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-26",
+          "rango": "",
+          "celebracion": "Lunes de la XXX Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-27",
+          "rango": "",
+          "celebracion": "Martes de la XXX Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-28",
+          "rango": "F",
+          "celebracion": "Santos Simón y Judas, apóstoles",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-29",
+          "rango": "",
+          "celebracion": "Jueves de la XXX Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-30",
+          "rango": "",
+          "celebracion": "Viernes de la XXX Semana del Tiempo Ordinario",
+          "tiempo": "OT"
+        },
+        {
+          "fecha": "2026-10-31",
+          "rango": "m",
+          "celebracion": "Sábado de la XXX Semana del Tiempo Ordinario; Santa María en sábado",
+          "tiempo": "OT"
+        }
+      ],
+      "noviembre": [
+        {
+          "fecha": "2026-11-01",
+          "dia_semana": "Domingo",
+          "grado": "S",
+          "celebracion": "Todos los Santos",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-02",
+          "dia_semana": "Lunes",
+          "grado": "",
+          "celebracion": "Conmemoración de todos los Fieles Difuntos",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-03",
+          "dia_semana": "Martes",
+          "grado": "M",
+          "celebracion": "San Martín de Porres, religioso",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-04",
+          "dia_semana": "Miércoles",
+          "grado": "M",
+          "celebracion": "San Carlos Borromeo, obispo",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-05",
+          "dia_semana": "Jueves",
+          "grado": "",
+          "celebracion": "Jueves de la XXXI Semana del Tiempo Ordinario",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-06",
+          "dia_semana": "Viernes",
+          "grado": "",
+          "celebracion": "Viernes de la XXXI Semana del Tiempo Ordinario",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-07",
+          "dia_semana": "Sábado",
+          "grado": "",
+          "celebracion": "Sábado de la XXXI Semana del Tiempo Ordinario; Santa María en sábado",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-08",
+          "dia_semana": "Domingo",
+          "grado": "",
+          "celebracion": "XXXII Domingo del Tiempo Ordinario",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-09",
+          "dia_semana": "Lunes",
+          "grado": "F",
+          "celebracion": "La Dedicación de la Basílica de Letrán",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-10",
+          "dia_semana": "Martes",
+          "grado": "M",
+          "celebracion": "San León el Magno, papa y doctor de la Iglesia",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-11",
+          "dia_semana": "Miércoles",
+          "grado": "M",
+          "celebracion": "San Martín de Tours, obispo",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-12",
+          "dia_semana": "Jueves",
+          "grado": "M",
+          "celebracion": "San Josafat, obispo y mártir",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-13",
+          "dia_semana": "Viernes",
+          "grado": "",
+          "celebracion": "Viernes de la XXXII Semana del Tiempo Ordinario",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-14",
+          "dia_semana": "Sábado",
+          "grado": "",
+          "celebracion": "Sábado de la XXXII Semana del Tiempo Ordinario; Santa María en sábado",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-15",
+          "dia_semana": "Domingo",
+          "grado": "",
+          "celebracion": "XXXIII Domingo del Tiempo Ordinario",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-16",
+          "dia_semana": "Lunes",
+          "grado": "",
+          "celebracion": "Lunes de la XXXIII Semana del Tiempo Ordinario; Santa Gertrudis, virgen; Santa Margarita de Escocia",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-17",
+          "dia_semana": "Martes",
+          "grado": "M",
+          "celebracion": "Santa Isabel de Hungría, religiosa",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-18",
+          "dia_semana": "Miércoles",
+          "grado": "",
+          "celebracion": "Miércoles de la XXXIII Semana del Tiempo Ordinario; La Dedicación de las Basílicas de los Santos Pedro y Pablo, apóstoles",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-19",
+          "dia_semana": "Jueves",
+          "grado": "",
+          "celebracion": "Jueves de la XXXIII Semana del Tiempo Ordinario",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-20",
+          "dia_semana": "Viernes",
+          "grado": "",
+          "celebracion": "Viernes de la XXXIII Semana del Tiempo Ordinario",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-21",
+          "dia_semana": "Sábado",
+          "grado": "M",
+          "celebracion": "La Presentación de la Santísima Virgen María",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-22",
+          "dia_semana": "Domingo",
+          "grado": "S",
+          "celebracion": "Nuestro Señor Jesucristo, Rey del Universo",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-23",
+          "dia_semana": "Lunes",
+          "grado": "",
+          "celebracion": "Lunes de la XXXIV Semana del Tiempo Ordinario; San Clemente I, papa y mártir; San Columbano, abad",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-24",
+          "dia_semana": "Martes",
+          "grado": "M",
+          "celebracion": "Santos Andrés Dung-Lac, presbítero, y compañeros, mártires",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-25",
+          "dia_semana": "Miércoles",
+          "grado": "",
+          "celebracion": "Miércoles de la XXXIV Semana del Tiempo Ordinario; Santa Catalina de Alejandría, virgen y mártir",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-26",
+          "dia_semana": "Jueves",
+          "grado": "",
+          "celebracion": "Jueves de la XXXIV Semana del Tiempo Ordinario",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-27",
+          "dia_semana": "Viernes",
+          "grado": "",
+          "celebracion": "Viernes de la XXXIV Semana del Tiempo Ordinario",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-28",
+          "dia_semana": "Sábado",
+          "grado": "",
+          "celebracion": "Sábado de la XXXIV Semana del Tiempo Ordinario; Santa María en sábado",
+          "tiempo": "Tiempo Ordinario"
+        },
+        {
+          "fecha": "2026-11-29",
+          "dia_semana": "Domingo",
+          "grado": "",
+          "celebracion": "I Domingo de Adviento",
+          "tiempo": "Adviento"
+        },
+        {
+          "fecha": "2026-11-30",
+          "dia_semana": "Lunes",
+          "grado": "F",
+          "celebracion": "San Andrés, apóstol",
+          "tiempo": "Adviento"
+        }
+      ],
+      "diciembre": [
+        {
+          "fecha": "2026-12-01",
+          "rango": "",
+          "celebracion": "Martes de la I Semana de Adviento",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-02",
+          "rango": "",
+          "celebracion": "Miércoles de la I Semana de Adviento",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-03",
+          "rango": "M",
+          "celebracion": "San Francisco Javier, presbítero (Jueves de la I Semana de Adviento)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-04",
+          "rango": "m",
+          "celebracion": "Viernes de la I Semana de Adviento (San Juan Damasceno, presbítero y doctor de la Iglesia)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-05",
+          "rango": "",
+          "celebracion": "Sábado de la I Semana de Adviento",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-06",
+          "rango": "",
+          "celebracion": "II Domingo de Adviento",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-07",
+          "rango": "M",
+          "celebracion": "San Ambrosio, obispo y doctor de la Iglesia",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-08",
+          "rango": "S",
+          "celebracion": "La Inmaculada Concepción de la Bienaventurada Virgen María",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-09",
+          "rango": "m",
+          "celebracion": "Miércoles de la II Semana de Adviento (San Juan Diego Cuauhtlatoatzin)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-10",
+          "rango": "m",
+          "celebracion": "Jueves de la II Semana de Adviento (Nuestra Señora de Loreto)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-11",
+          "rango": "m",
+          "celebracion": "Viernes de la II Semana de Adviento (San Dámaso I, papa)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-12",
+          "rango": "F",
+          "celebracion": "Nuestra Señora de Guadalupe",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-13",
+          "rango": "",
+          "celebracion": "III Domingo de Adviento «Gaudete»",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-14",
+          "rango": "M",
+          "celebracion": "San Juan de la Cruz, presbítero y doctor de la Iglesia",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-15",
+          "rango": "",
+          "celebracion": "Martes de la III Semana de Adviento",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-16",
+          "rango": "",
+          "celebracion": "Miércoles de la III Semana de Adviento",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-17",
+          "rango": "",
+          "celebracion": "Feria de Adviento (17 de diciembre)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-18",
+          "rango": "",
+          "celebracion": "Feria de Adviento (18 de diciembre)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-19",
+          "rango": "",
+          "celebracion": "Feria de Adviento (19 de diciembre)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-20",
+          "rango": "",
+          "celebracion": "IV Domingo de Adviento",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-21",
+          "rango": "m*",
+          "celebracion": "Feria de Adviento (21 de diciembre) (San Pedro Canisio, presbítero y doctor de la Iglesia)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-22",
+          "rango": "",
+          "celebracion": "Feria de Adviento (22 de diciembre)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-23",
+          "rango": "",
+          "celebracion": "Feria de Adviento (23 de diciembre)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-24",
+          "rango": "m*",
+          "celebracion": "Feria de Adviento (24 de diciembre) (San Juan Cancio, presbítero)",
+          "tiempo": "ADV"
+        },
+        {
+          "fecha": "2026-12-25",
+          "rango": "S",
+          "celebracion": "El Nacimiento del Señor",
+          "tiempo": "NAV"
+        },
+        {
+          "fecha": "2026-12-26",
+          "rango": "F",
+          "celebracion": "San Esteban, protomártir",
+          "tiempo": "NAV"
+        },
+        {
+          "fecha": "2026-12-27",
+          "rango": "F",
+          "celebracion": "La Sagrada Familia de Jesús, María y José",
+          "tiempo": "NAV"
+        },
+        {
+          "fecha": "2026-12-28",
+          "rango": "F",
+          "celebracion": "Los Santos Inocentes, mártires",
+          "tiempo": "NAV"
+        },
+        {
+          "fecha": "2026-12-29",
+          "rango": "m*",
+          "celebracion": "Día V dentro de la Octava de la Natividad del Señor (San Tomás Becket, obispo y mártir)",
+          "tiempo": "NAV"
+        },
+        {
+          "fecha": "2026-12-30",
+          "rango": "",
+          "celebracion": "Día VI dentro de la Octava de la Natividad del Señor",
+          "tiempo": "NAV"
+        },
+        {
+          "fecha": "2026-12-31",
+          "rango": "m*",
+          "celebracion": "Día VII dentro de la Octava de la Natividad del Señor (San Silvestre I, papa)",
+          "tiempo": "NAV"
+        }
+      ]
+      
+  }
+  

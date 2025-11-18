@@ -1,0 +1,155 @@
+{
+    "normas_plan_de_vida": [
+      {
+        "codigo": "OF.o.",
+        "nombre": "Ofrecimiento de obras",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "Or.M.",
+        "nombre": "Oración de la Mañana",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "Or.T.",
+        "nombre": "Oración de la Tarde",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "S.M.",
+        "nombre": "Santa Misa",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "S.C.",
+        "nombre": "Sagrada Comunión",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "An.Re.",
+        "nombre": "Angelus / Regina Coeli",
+        "frecuencia": "diaria",
+        "notas": "Ángelus el resto del año litúrgico; Regina Coeli todos los días durante el tiempo pascual."
+      },
+      {
+        "codigo": "V.S.S.",
+        "nombre": "Visita al Santísimo Sacramento",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "S.R.",
+        "nombre": "Santo Rosario",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "M.S.R.",
+        "nombre": "Meditación del Santo Rosario",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "Le.E.",
+        "nombre": "Lectura Espiritual",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "N.T.",
+        "nombre": "Lectura del Nuevo Testamento",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "Pr.",
+        "nombre": "Preces",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "Ex.p.",
+        "nombre": "Examen particular",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "Ex.g.",
+        "nombre": "Examen general",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "3 Av.",
+        "nombre": "Tres Avemarías por la Santa Pureza",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "Ag.b.",
+        "nombre": "Agua bendita",
+        "frecuencia": "diaria",
+        "notas": ""
+      },
+      {
+        "codigo": "CF.",
+        "nombre": "Confesión",
+        "frecuencia": "semanal",
+        "notas": "Recomendada una vez por semana."
+      },
+      {
+        "codigo": "Ch.",
+        "nombre": "Charla fraterna",
+        "frecuencia": "quincenal",
+        "notas": "Habitualmente en domingo, cada quince días."
+      },
+      {
+        "codigo": "Mo.se.",
+        "nombre": "Mortificación semanal",
+        "frecuencia": "semanal",
+        "notas": "Particularmente los sábados."
+      },
+      {
+        "codigo": "S.",
+        "nombre": "Salve de los sábados",
+        "frecuencia": "semanal",
+        "notas": "Sábados."
+      },
+      {
+        "codigo": "S.2.",
+        "nombre": "Salmo 2",
+        "frecuencia": "semanal",
+        "notas": "Martes."
+      },
+      {
+        "codigo": "A.D.",
+        "nombre": "Adoro Te Devote",
+        "frecuencia": "semanal",
+        "notas": "Jueves."
+      },
+      {
+        "codigo": "Cartas.",
+        "nombre": "Cartas al Padre",
+        "frecuencia": "ocasional",
+        "notas": "Según indicación o necesidad."
+      },
+      {
+        "codigo": "Re.m.",
+        "nombre": "Retiro mensual",
+        "frecuencia": "mensual",
+        "notas": ""
+      },
+      {
+        "codigo": "Or.A.",
+        "nombre": "Acordaos",
+        "frecuencia": "diaria",
+        "notas": ""
+      }
+    ]
+  }
+  

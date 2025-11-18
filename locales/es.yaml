@@ -1,0 +1,93 @@
+es:
+  calendar:
+    one_letter:
+      monday: L
+      tuesday: M
+      wednesday: X
+      thursday: J
+      friday: V
+      saturday: S
+      sunday: D
+
+      week: S      # de "Semana"
+
+      quarter: T   # de "Trimestre" (puedes dejar Q si prefieres)
+
+    short:
+      month:
+        january: Ene
+        february: Feb
+        march: Mar
+        april: Abr
+        may: May
+        june: Jun
+        july: Jul
+        august: Ago
+        september: Sep
+        october: Oct
+        november: Nov
+        december: Dic
+
+    month:
+      january: Enero
+      february: Febrero
+      march: Marzo
+      april: Abril
+      may: Mayo
+      june: Junio
+      july: Julio
+      august: Agosto
+      september: Septiembre
+      october: Octubre
+      november: Noviembre
+      december: Diciembre
+
+    weekdays:
+      full:
+        monday: Lunes
+        tuesday: Martes
+        wednesday: Miércoles
+        thursday: Jueves
+        friday: Viernes
+        saturday: Sábado
+        sunday: Domingo
+
+        week: Semana
+
+      short:
+        monday: Lun
+        tuesday: Mar
+        wednesday: Mié
+        thursday: Jue
+        friday: Vie
+        saturday: Sáb
+        sunday: Dom
+
+        week: Sem
+
+  menu_calendar: Calendario
+  schedule: Horario
+  top_priorities: Prioridades principales
+  daily_notes: Notas diarias
+  more_daily_notes: Más
+  personal_notes: Notas personales
+
+  daily_reflect:
+    name: Reflexión
+
+    goals: Metas
+    grateful: Motivos de gratitud
+    best_thing: Lo mejor que pasó hoy
+    log: Registro diario
+
+  todo:
+    index: Índice de tareas
+    menu_index: Tareas
+    single_page: Tareas
+    menu_index_short: "Tareas"
+
+  notes:
+    index: Índice de notas
+    menu_index: Notas
+    single_page: Notas
+    menu_index_short: "Notas"
